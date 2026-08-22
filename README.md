@@ -4,8 +4,12 @@ Exploratory Data Analysis of Netflix Movies &amp; TV Shows using Python, Pandas,
 
 ### Movies vs TV Shows
 
-![Movies vs TV Shows](images/01_movies_vs_tv_shows.png)
+![Movies vs TV Shows](01_movies_vs_tv_shows.png)
 
 ### Netflix Content Growth
 
-![Content Growth](images/02_content_added_over_years.png)
+![Content Growth](02_content_added_over_years.png)
+
+### Movies vs TV Shows Over Time
+
+![Movies vs TV Shows Over Time](03_movies_vs_tv_over_years.png)
